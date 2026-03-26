@@ -1,0 +1,7 @@
+pandas
+numpy
+sqlite3
+streamlit
+apache-airflow
+requests
+python-dotenv
